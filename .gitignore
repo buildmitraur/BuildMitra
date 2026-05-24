@@ -1,0 +1,41 @@
+# Gradle files
+.gradle/
+build/
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log Files
+logs
+*.log
+
+# Android Studio
+.idea/
+.idea_modules/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (if you use it)
+google-services.json
+
+# Android Profiler
+profiler-results
+*.trace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Fabric Config Files
+fabric.properties
+crashlytics.properties
